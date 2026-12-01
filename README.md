@@ -408,6 +408,7 @@ If you find our survey useful, please kindly cite our paper:
 | :---------------------------------: | ------------------------------------------------------------ |
 |                ACLUE                | [[Source](https://github.com/isen-zhang/ACLUE)               |
 |             AgentBench              | [[Source](https://llmbench.ai/agent)]                        |
+|            AIVideoWatch             | [[Source](https://aivideowatch.com/price-index)]             |
 |             AlpacaEval              | [[Source](https://tatsu-lab.github.io/alpaca_eval/)]         |
 |                ANGO                 | [[Source](https://huggingface.co/spaces/AngoHF/ANGO-Leaderboard)] |
 |              BeHonest               | [[Source](https://gair-nlp.github.io/BeHonest/#leaderboard)] |
