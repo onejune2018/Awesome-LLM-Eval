@@ -269,6 +269,7 @@ If you find our survey useful, please kindly cite our paper:
 |Prompt flow | Microsoft | [promptflow](github.com/microsoft/promptflow) | 一套开发工具，旨在简化基于 LLM 的AI应用的端到端开发周期，从构思、原型设计、测试、评估到生产部署和监控。它使提示工程变得更加容易，使您能构建具有产品级质量的 LLM 应用. |
 | DeepEval | mr-gpt | [DeepEval](github.com/mr-gpt/deepeval) | DeepEval：提供一种 Pythonic 方式在 LLM 管线上运行离线评估，以便轻松投入生产 |
 | CONNER | Tencent AI Lab | [CONNER](https://github.com/ChanLiang/CONNER) | CONNER：一个综合性的大模型知识评估框架，旨在从六个重要角度系统地、自动地评估生成的信息——事实性、相关性、连贯性、信息性、有用性和有效性。 |
+| hermeval | bharatsikka | [hermeval](https://github.com/bharatsikka/hermeval) | hermeval：检查并记录大模型评测分数所依赖的一切（数据集、权重、提示词、推理引擎版本与设置、硬件、环境），判断一次运行能否复现，并用配对统计逐题比较不同运行。支持 llama.cpp、Ollama、vLLM 和 SGLang；其核心套件（GSM8K、ARC-Challenge、MMLU）在全部 16,533 道题上与 lm-evaluation-harness 0.4.13 的结果一致。 |
 
 <br><br>
 ## Datasets-or-Benchmark
