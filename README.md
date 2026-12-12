@@ -400,6 +400,8 @@ If you find our survey useful, please kindly cite our paper:
 
 - [Chat Arena: anonymous models side-by-side and vote for which one is better](https://chat.lmsys.org/?arena) - An open-source AI LLM "anonymous" arena! Here, you can become a judge, score two model responses without knowing their identities, and after scoring, the true identities of the models will be revealed. Participants include Vicuna, Koala, OpenAssistant (oasst), Dolly, ChatGLM, StableLM, Alpaca, LLaMA, and more.
 
+- [Pelican Benchmark](https://pelicanbenchmark.com/models) - A community collection of the same visual test given to many models: each entry is one model's SVG drawing or HTML animation of a pelican riding a bicycle, shown on its own page so outputs can be compared side by side. No scores or rankings.
+
 ![image](https://github.com/onejune2018/Awesome-LLM-Eval/assets/35061855/7c6c2ff4-a189-42c8-a8d4-e4defecebf85)
 
 ## Leaderboards
