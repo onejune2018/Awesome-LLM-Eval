@@ -454,6 +454,7 @@ If you find our survey useful, please kindly cite our paper:
 | TheoremOne LLM Benchmarking Metrics | [[Source](https://llm-evals.formula-labs.com/)]              |
 |               Toloka                | [[Source](https://toloka.ai/llm-leaderboard/)]               |
 |              Toolbench              | [[Source](https://huggingface.co/spaces/qiantong-xu/toolbench-leaderboard)] |
+|             VectorBench             | [[Source](https://vectorbench.ai/leaderboard)]               |
 |           VisualWebArena            | [[Source](https://jykoh.com/vwa)]                            |
 |               We-Math               | [[Source](https://we-math.github.io/#leaderboard)]           |
 |               WHOOPS!               | [[Source](https://whoops-benchmark.github.io)]               |
