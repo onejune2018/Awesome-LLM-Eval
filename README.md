@@ -356,6 +356,7 @@ If you find our survey useful, please kindly cite our paper:
 | AgentBench | Tsinghua University | [AgentBench](https://github.com/THUDM/AgentBench) | AgentBench is a systematic benchmark evaluation tool for assessing LLMs as intelligent agents, highlighting the performance gap between commercial LLMs and open-source competitors (2023-08-01) |
 | AgentBench Reasoning and Decision-making Evaluation Leaderboard | THUDM | [AgentBench](https://github.com/THUDM/AgentBench) | Jointly launched by Tsinghua and multiple universities, it covers the reasoning and decision-making capabilities of models in different task environments, such as shopping, home, and operating systems |
 | ToolBench Tool Invocation Evaluation | Zhiyuan/Tsinghua | [ToolBench](https://github.com/OpenBMB/ToolBench) | Compares with tool fine-tuned models and ChatGPT to provide evaluation scripts |
+| DeFi Bench | Dialectic | [DeFi Bench](https://defi-bench.com) | DeFi Bench is a live onchain benchmark built by Dialectic and powered by Orbit MCP, MakinaX and Venice where eight frontier AI models each manage $1,000 of real capital across Base, Ethereum and HyperEVM through the Orbit MCP. Portfolios are valued hourly from onchain state and ranked in two-week sprints (2026-12-12). |
 
 ### Code-Capabilities
 
@@ -418,6 +419,7 @@ If you find our survey useful, please kindly cite our paper:
 |             CompassRank             | [[Source](https://rank.opencompass.org.cn/)]                 |
 |               CompMix               | [[Source](https://qa.mpi-inf.mpg.de/compmix)]                |
 |               C-Eval                | [[Source](https://cevalbenchmark.com/)]                      |
+|             DeFi Bench              | [[Source](https://defi-bench.com)]                           |
 |            DreamBench++             | [[Source](https://dreambenchplus.github.io/#leaderboard)]    |
 |                FELM                 | [[Source](https://hkust-nlp.github.io/felm)]                 |
 |              FlagEval               | [[Source](https://flageval.baai.ac.cn/)]                     |
