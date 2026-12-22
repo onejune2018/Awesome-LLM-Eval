@@ -423,7 +423,7 @@ If you find our survey useful, please kindly cite our paper:
 
 <br><br>
 ## Demos
-- [Chat Arena: anonymous models side-by-side and vote for which one is better](https://chat.lmsys.org/?arena) - 开源AI大模型“匿名”竞技场！你在这里可以成为一名裁判，给两个事先不知道名字的模型回答打分，评分后将给出他们的真实身份。目前已经“参赛”的选手包括Vicuna、Koala、OpenAssistant (oasst)、Dolly、ChatGLM、StableLM、Alpaca、LLaMA等。
+- [Chat Arena: anonymous models side-by-side and vote for which one is better](https://lmarena.ai/) - 开源AI大模型“匿名”竞技场！你在这里可以成为一名裁判，给两个事先不知道名字的模型回答打分，评分后将给出他们的真实身份。目前已经“参赛”的选手包括Vicuna、Koala、OpenAssistant (oasst)、Dolly、ChatGLM、StableLM、Alpaca、LLaMA等。
 
 ![image](https://github.com/onejune2018/Awesome-LLM-Eval/assets/35061855/7c6c2ff4-a189-42c8-a8d4-e4defecebf85)
 
@@ -437,7 +437,7 @@ If you find our survey useful, please kindly cite our paper:
 | AlpacaEval                             | [[Source](https://tatsu-lab.github.io/alpaca_eval/)]                                   |
 | ANGO                                   | [[Source](https://huggingface.co/spaces/AngoHF/ANGO-Leaderboard)]                      |
 | Big Code Models Leaderboard            | [[Source](https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard)]           |
-| Chatbot Arena                          | [[Source](https://chat.lmsys.org/)]                                                    |
+| Chatbot Arena                          | [[Source](https://lmarena.ai/)]                                                    |
 | CLEVA                                  | [[Source](http://www.lavicleva.com/)]                                                  |
 | C-Eval                                 | [[Source](https://cevalbenchmark.com/)]                                                |
 | FlagEval                               | [[Source](https://flageval.baai.ac.cn/)]                                               |
