@@ -393,6 +393,7 @@ If you find our survey useful, please kindly cite our paper:
 |                FELM                 | [[Source](https://hkust-nlp.github.io/felm)]                 |
 |              FlagEval               | [[Source](https://flageval.baai.ac.cn/)]                     |
 |      Hallucination Leaderboard      | [[Source](https://github.com/vectara/hallucination-leaderboard)] |
+| Highworth AI | [[Source](https://highworth.ai)] |
 |                HELM                 | [[Source](https://crfm.stanford.edu/helm/)]                  |
 |  Huggingface Open LLM Leaderboard   | [[Source](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)] |
 |  Huggingface LLM Perf Leaderboard   | [[Source](https://huggingface.co/spaces/optimum/llm-perf-leaderboard)] |
@@ -428,6 +429,8 @@ If you find our survey useful, please kindly cite our paper:
 |           VisualWebArena            | [[Source](https://jykoh.com/vwa)]                            |
 |               We-Math               | [[Source](https://we-math.github.io/#leaderboard)]           |
 |               WHOOPS!               | [[Source](https://whoops-benchmark.github.io)]               |
+
+> Highworth AI is a community-sentiment leaderboard: it aggregates verbatim public user reviews using per-channel priors and Bayesian shrinkage, rather than capability benchmarks.
 
 
 
