@@ -358,7 +358,6 @@ If you find our survey useful, please kindly cite our paper:
 | ToolBench Tool Invocation Evaluation | Zhiyuan/Tsinghua | [ToolBench](https://github.com/OpenBMB/ToolBench) | Compares with tool fine-tuned models and ChatGPT to provide evaluation scripts |
 | Tool-Calling & Abstention Bench (EN/DE) | LaertesAI | [tool-calling-abstention-bench](https://github.com/LaertesAI/tool-calling-abstention-bench) | Bilingual (EN/DE) 160-case benchmark and zero-dependency OpenAI-compatible eval runner measuring unseen strict tool calling (50%), capability-gap abstention (30%), and prompt-injection resistance (20%) (2027-01-01) |
 
-
 ### Code-Capabilities
 
 | Name | Institution | URL | Introduction |
